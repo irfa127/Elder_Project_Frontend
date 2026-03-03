@@ -1,4 +1,4 @@
-const API_URL = "https://elder-backend-a7db.vercel.app/";
+const API_URL = "https://elder-backend-a7db.vercel.app";
 let isRequestInProgress = false; // every 5 second dashboard refresh aagum
 let currentUser = null; // Global variable to store logged-in user
 
